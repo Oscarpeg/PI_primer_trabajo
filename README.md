@@ -7,7 +7,7 @@ Este proyecto implementa conversiones de espacios de color de forma manual usand
 - **HSV**: Representación por matiz, saturación y valor
 
 ## Autor
-[Tu Nombre]
+Oscar Mauricio Peñuela Guerrero
 
 ## Fecha
 Febrero 2026
@@ -38,7 +38,6 @@ make
 ## Uso
 ```bash
 ./procesamiento              # Usa imagen.jpg por defecto
-./procesamiento foto.png     # Usa una imagen específica
 ```
 
 ## Funcionalidades
